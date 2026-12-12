@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="id" class="scheme-light-dark">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,12 +11,15 @@
   <!-- shortcut: Tailwind Play CDN dipakai untuk kesederhanaan 1 file, ganti ke Tailwind CLI jika halaman makin kompleks -->
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
+
 <body class="min-h-dvh flex flex-col bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased">
   <!-- Header & gradasi biru ala Ruang GTK -->
-  <header class="bg-linear-to-b from-blue-600 via-blue-600 to-slate-50 dark:from-blue-900 dark:via-blue-900 dark:to-slate-950 text-white pt-6 pb-20">
+  <header
+    class="bg-linear-to-b from-blue-600 via-blue-600 to-slate-50 dark:from-blue-900 dark:via-blue-900 dark:to-slate-950 text-white pt-6 pb-20">
     <div class="max-w-4xl mx-auto px-5">
       <div class="flex flex-wrap items-center gap-4">
-        <img src="logo.png" alt="Logo Dinas Pendidikan dan Kebudayaan Kota Samarinda" class="h-12 sm:h-14 w-auto shrink-0">
+        <img src="logo.png" alt="Logo Dinas Pendidikan dan Kebudayaan Kota Samarinda"
+          class="h-12 sm:h-14 w-auto shrink-0">
         <div>
           <h1 class="text-xl sm:text-2xl font-bold tracking-tight">
             Portal Pendidik dan Tenaga Kependidikan
@@ -28,20 +32,14 @@
 
       <form id="search-form" role="search" class="mt-6">
         <label for="search" class="sr-only">Cari layanan</label>
-        <div class="flex items-center bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-transparent focus-within:border-blue-300 dark:focus-within:border-blue-500">
-          <input
-            id="search"
-            type="search"
-            placeholder="Cari Layanan.."
-            autocomplete="off"
-            class="w-full bg-transparent px-4 py-3 text-sm sm:text-base text-slate-900 dark:text-slate-100 placeholder:text-slate-400 focus:outline-none"
-          >
-          <button
-            type="submit"
-            aria-label="Cari"
-            class="px-4 py-3 text-slate-500 hover:text-blue-600 dark:text-slate-400 dark:hover:text-blue-400 rounded-r-xl focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-white"
-          >
-            <svg aria-hidden="true" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <div
+          class="flex items-center bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-transparent focus-within:border-blue-300 dark:focus-within:border-blue-500">
+          <input id="search" type="search" placeholder="Cari Layanan.." autocomplete="off"
+            class="w-full bg-transparent px-4 py-3 text-sm sm:text-base text-slate-900 dark:text-slate-100 placeholder:text-slate-400 focus:outline-none">
+          <button type="submit" aria-label="Cari"
+            class="px-4 py-3 text-slate-500 hover:text-blue-600 dark:text-slate-400 dark:hover:text-blue-400 rounded-r-xl focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-white">
+            <svg aria-hidden="true" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <circle cx="11" cy="11" r="8" />
               <path d="m21 21-4.3-4.3" />
             </svg>
@@ -53,27 +51,28 @@
 
   <main class="flex-1 -mt-12 pb-12">
     <div class="max-w-4xl mx-auto px-5">
-      <section aria-labelledby="layanan-heading" class="bg-white dark:bg-slate-900 rounded-2xl shadow-sm border border-slate-200/80 dark:border-slate-800 p-5 sm:p-7">
+      <section aria-labelledby="layanan-heading"
+        class="bg-white dark:bg-slate-900 rounded-2xl shadow-sm border border-slate-200/80 dark:border-slate-800 p-5 sm:p-7">
         <h2 id="layanan-heading" class="text-base sm:text-lg font-bold text-slate-900 dark:text-slate-100 mb-4">
           Layanan yang Tersedia
         </h2>
 
         <ul id="layanan-list" class="grid grid-cols-1 sm:grid-cols-2 gap-3" role="list">
           <li>
-            <a
-              href="https://sites.google.com/view/sirekon"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="group flex items-center gap-4 p-3.5 rounded-xl motion-safe:transition hover:bg-blue-50/70 dark:hover:bg-slate-800/80 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:focus-visible:outline-blue-400"
-            >
-              <span class="w-11 h-11 rounded-xl bg-blue-50 dark:bg-blue-950/60 flex items-center justify-center shrink-0" aria-hidden="true">
-                <svg class="w-6 h-6 text-blue-600 dark:text-blue-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <a href="https://sirekon.portalptk.my.id" target="_blank" rel="noopener noreferrer"
+              class="group flex items-center gap-4 p-3.5 rounded-xl motion-safe:transition hover:bg-blue-50/70 dark:hover:bg-slate-800/80 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:focus-visible:outline-blue-400">
+              <span
+                class="w-11 h-11 rounded-xl bg-blue-50 dark:bg-blue-950/60 flex items-center justify-center shrink-0"
+                aria-hidden="true">
+                <svg class="w-6 h-6 text-blue-600 dark:text-blue-400" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M9 11l3 3L22 4" />
                   <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
                 </svg>
               </span>
               <span class="flex-1 min-w-0">
-                <span class="block font-semibold text-slate-900 dark:text-slate-100 group-hover:text-blue-700 dark:group-hover:text-blue-400">
+                <span
+                  class="block font-semibold text-slate-900 dark:text-slate-100 group-hover:text-blue-700 dark:group-hover:text-blue-400">
                   SIREKON
                 </span>
                 <span class="block text-sm text-slate-500 dark:text-slate-400">
@@ -81,27 +80,30 @@
                 </span>
                 <span class="sr-only">(buka di tab baru)</span>
               </span>
-              <svg aria-hidden="true" class="w-5 h-5 shrink-0 text-blue-600 dark:text-blue-400 motion-safe:transition group-hover:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <svg aria-hidden="true"
+                class="w-5 h-5 shrink-0 text-blue-600 dark:text-blue-400 motion-safe:transition group-hover:translate-x-0.5"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
                 <path d="m9 18 6-6-6-6" />
               </svg>
             </a>
           </li>
 
           <li>
-            <a
-              href="https://sites.google.com/view/sihonorarium"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="group flex items-center gap-4 p-3.5 rounded-xl motion-safe:transition hover:bg-blue-50/70 dark:hover:bg-slate-800/80 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:focus-visible:outline-blue-400"
-            >
-              <span class="w-11 h-11 rounded-xl bg-amber-50 dark:bg-amber-950/50 flex items-center justify-center shrink-0" aria-hidden="true">
-                <svg class="w-6 h-6 text-amber-500 dark:text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <a href="https://sihonorarium.portalptk.my.id" target="_blank" rel="noopener noreferrer"
+              class="group flex items-center gap-4 p-3.5 rounded-xl motion-safe:transition hover:bg-blue-50/70 dark:hover:bg-slate-800/80 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:focus-visible:outline-blue-400">
+              <span
+                class="w-11 h-11 rounded-xl bg-amber-50 dark:bg-amber-950/50 flex items-center justify-center shrink-0"
+                aria-hidden="true">
+                <svg class="w-6 h-6 text-amber-500 dark:text-amber-400" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <rect width="20" height="14" x="2" y="5" rx="2" />
                   <path d="M2 10h20" />
                 </svg>
               </span>
               <span class="flex-1 min-w-0">
-                <span class="block font-semibold text-slate-900 dark:text-slate-100 group-hover:text-blue-700 dark:group-hover:text-blue-400">
+                <span
+                  class="block font-semibold text-slate-900 dark:text-slate-100 group-hover:text-blue-700 dark:group-hover:text-blue-400">
                   SIHONORARIUM
                 </span>
                 <span class="block text-sm text-slate-500 dark:text-slate-400">
@@ -109,27 +111,30 @@
                 </span>
                 <span class="sr-only">(buka di tab baru)</span>
               </span>
-              <svg aria-hidden="true" class="w-5 h-5 shrink-0 text-blue-600 dark:text-blue-400 motion-safe:transition group-hover:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <svg aria-hidden="true"
+                class="w-5 h-5 shrink-0 text-blue-600 dark:text-blue-400 motion-safe:transition group-hover:translate-x-0.5"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
                 <path d="m9 18 6-6-6-6" />
               </svg>
             </a>
           </li>
 
           <li>
-            <a
-              href="https://sites.google.com/view/sirekja"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="group flex items-center gap-4 p-3.5 rounded-xl motion-safe:transition hover:bg-blue-50/70 dark:hover:bg-slate-800/80 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:focus-visible:outline-blue-400"
-            >
-              <span class="w-11 h-11 rounded-xl bg-emerald-50 dark:bg-emerald-950/50 flex items-center justify-center shrink-0" aria-hidden="true">
-                <svg class="w-6 h-6 text-emerald-600 dark:text-emerald-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <a href="https://sirekja.portalptk.my.id" target="_blank" rel="noopener noreferrer"
+              class="group flex items-center gap-4 p-3.5 rounded-xl motion-safe:transition hover:bg-blue-50/70 dark:hover:bg-slate-800/80 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:focus-visible:outline-blue-400">
+              <span
+                class="w-11 h-11 rounded-xl bg-emerald-50 dark:bg-emerald-950/50 flex items-center justify-center shrink-0"
+                aria-hidden="true">
+                <svg class="w-6 h-6 text-emerald-600 dark:text-emerald-400" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M3 3v18h18" />
                   <path d="m19 9-5 5-4-4-3 3" />
                 </svg>
               </span>
               <span class="flex-1 min-w-0">
-                <span class="block font-semibold text-slate-900 dark:text-slate-100 group-hover:text-blue-700 dark:group-hover:text-blue-400">
+                <span
+                  class="block font-semibold text-slate-900 dark:text-slate-100 group-hover:text-blue-700 dark:group-hover:text-blue-400">
                   SIREKJA
                 </span>
                 <span class="block text-sm text-slate-500 dark:text-slate-400">
@@ -137,7 +142,10 @@
                 </span>
                 <span class="sr-only">(buka di tab baru)</span>
               </span>
-              <svg aria-hidden="true" class="w-5 h-5 shrink-0 text-blue-600 dark:text-blue-400 motion-safe:transition group-hover:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <svg aria-hidden="true"
+                class="w-5 h-5 shrink-0 text-blue-600 dark:text-blue-400 motion-safe:transition group-hover:translate-x-0.5"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
                 <path d="m9 18 6-6-6-6" />
               </svg>
             </a>
@@ -187,4 +195,5 @@
     });
   </script>
 </body>
+
 </html>
